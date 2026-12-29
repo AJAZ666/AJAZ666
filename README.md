@@ -1,16 +1,38 @@
-## Hi there 👋
+# 房梓豪 Zihao Fang
 
-<!--
-**AJAZ666/AJAZ666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**2027 届信用管理本科（广东金融学院）· AI 应用落地实践者**
 
-Here are some ideas to get you started:
+学的是企业信用与风险管理，实习中发现大量工作卡在"重复核对、手工整理"上，于是开始自己动手：用大模型辅助开发，把真实业务流程做成能跑的自动化工具。原则是**机器处理九成、疑难留给人裁定**——歧义不编造、原文优先于记忆、每一步可复核。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 项目
+
+### [pdf-name-boxer](https://github.com/AJAZ666/pdf-name-boxer) · 综测证明整理工具
+上传一堆证明 PDF，自动分类加分、定位姓名页码、红框图名、检测公章、生成 Word。
+真实运行：21 份证明 19 份命中出稿（文字层 0 消耗 + 腾讯云 OCR，失败回退本地 RapidOCR），机器约 25 分钟。
+`Python` `PyMuPDF` `OCR` `python-docx`
+
+### 校招信息自动化系统（个人运行中）
+2026 年 8 月上线，持续运行约 5 个月：每日早晚自动汇总校招邮件、结构化提取岗位信息、维护飞书多维表格（峰值 269 家企业）、飞书卡片推送与日历提醒。累计处理邮件 479 封、分类归档 292 封，无新任务时静默不打扰。
+`豆包定时任务` `飞书多维表格` `飞书卡片` `飞书日历`
+
+### 票据一键通（实习项目）
+广东非税电子票据批量下载与规范命名工具：从缴款通知书 PDF 中解码提取 20 位通知书号（兼容两种编码 + ToUnicode CMap 还原），按内容匹配 Excel 台账生成规范文件名，批量下载即命名，异常/缺号自动出清单。
+纯 PowerShell + WPS、零安装、数据不出内网；主程序约 1889 行，含 85 项断言的验证脚本。原需一周的任务，工具化后 2 小时完成（含人工纠错）。
+`PowerShell` `PDF 解析` `Excel 台账匹配`
+
+### [webar-particles](https://github.com/AJAZ666/webar-particles) · WebAR 粒子互动
+Three.js + MediaPipe Hands 单文件手势粒子交互，浏览器打开即玩。
+
+## 工具箱
+
+飞书（多维表格 / 卡片 / 日历）· 豆包 · Python · PowerShell · Excel/WPS · OCR（腾讯云 / RapidOCR）· LightGBM
+
+## 背景
+
+- 广东金融学院信用管理专业，2027 届；第二届"远东杯"全国信用管理创新能力大赛团体一等奖、最佳信用人才奖
+- 实习：广州市融资再担保有限公司（风控助理）、东莞农村商业银行中心支行（个贷经理助理）
+- 证书：初级会计、基金从业、计算机二级、英语四级
+
+## 联系
+
+📮 13922910567@163.com
